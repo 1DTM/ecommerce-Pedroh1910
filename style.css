@@ -1,0 +1,141 @@
+*{
+    box-sizing:border-box
+}
+
+.header-content{
+    width: 100%;
+height: 60px;
+flex-shrink: 0;
+background: #00AEFF;
+
+}
+
+.body{
+    body {
+        display: flex;
+        flex-direction: column; /* empilha elementos verticalmente */
+        align-items: center;    /* centraliza horizontalmente */
+        margin: 0;
+        padding-top: 0px;      /* afasta do topo da página */
+        background: #222;
+        font-family: Montserrat, sans-serif;
+        color: #F9F9F9;
+      }
+}
+h1{
+    color: #181818;
+font-family: Montserrat;
+font-size: 16px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+text-align: center;
+}
+
+p{
+    color: #181818;
+font-family: Montserrat;
+font-size: 24px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+text-align: center;
+}
+
+.jordan {
+height: 378px;
+flex-shrink: 0;
+background-image: url(./img/Group\ 19\ \(1\).png);
+width: 100%;
+}
+
+#j {
+    color: #F9F9F9;
+font-family: Montserrat;
+font-size: 48px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+text-align: left;
+}
+#t{
+    color: #F9F9F9;
+    font-family: Montserrat;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 160%; 
+    text-align: left;
+}
+
+.texto {
+    display: flex;
+      flex-direction: column; 
+      align-items: center;    
+}
+#d{
+    color: #181818;
+font-family: Montserrat;
+font-size: 32px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+text-align: center;
+margin-top: 10px;
+}
+#f{
+    color: #474747;
+text-align: center;
+font-family: Montserrat;
+font-size: 20px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+text-align: center;
+}
+
+.Tenis{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 39px;
+}
+
+.t1{
+    width: 415px;
+    height: 302px;
+    flex-shrink: 0;
+    background: #dad7d7;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 25px;
+}
+
+.direitos {
+    width: 100%;
+    height: 60px;
+    flex-shrink: 0;
+    background: #00AEFF; 
+}
+
+#A{
+    color: #181818;
+font-family: Montserrat;
+font-size: 18px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+}
+
+@media (max-width:760px){
+    body{
+        background-color: rgb(196, 196, 196);   
+    }
+    .article-header{
+        font-size: 1.8em;
+    }
+    header, .articles{
+        padding: 40px;
+    }
+}

@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+.topo {
+    width: 100%px;
+    height: 60px;
+    flex-shrink: 0;
+    background: #00AEFF;
+}
+
+.logo {
+    text-align: center;
+    font-weight: bold;
+    padding: 15px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+.produto {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 800px;
+    display: flex;
+    gap: 30px;
+}
+
+.produto img {
+    width: 300px;
+    border-radius: 8px;
+}
+
+.info {
+    max-width: 400px;
+}
+
+.info h2 {
+    margin: 5px 0;
+}
+
+.preco {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.miniaturas img {
+    width: 60px;
+    border: 1px solid #ddd;
+    margin-right: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.tamanhos button {
+    margin: 5px;
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    background-color: white;
+    cursor: pointer;
+}
+
+.acoes {
+    margin-top: 15px;
+}
+
+.acoes button {
+    padding: 10px 20px;
+    margin-right: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.carrinho {
+    background-color: black;
+    color: white;
+}
+
+.favorito {
+    background-color: white;
+    border: 1px solid #ccc;
+}
+
+.shipping {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.rodape {
+    width: 100%;
+    height: 60px;
+    flex-shrink: 0;
+    text-align: center;
+    background-color: #00aaff;
+    margin-top: 330px;
+    
+}
